@@ -1,0 +1,17 @@
+from py_scripts.core import *
+import pytest
+
+def test_digest(tmp_path):
+    p = tmp_path / 'x'
+    p.write_bytes(b'abc')
+    assert checksum(p) == 'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'
+
+def test_plan_and_collision(tmp_path):
+    p = tmp_path / 'old.txt'
+    p.write_text('sample')
+    assert rename_plan(tmp_path, 'old', 'new') == [(p, tmp_path / 'new.txt')]
+    (tmp_path / 'new.txt').touch()
+    with pytest.raises(FileExistsError):
+        rename_plan(tmp_path, 'old', 'new')
+def _h674(x):
+    return x
