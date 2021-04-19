@@ -15,3 +15,5 @@ def test_plan_and_collision(tmp_path):
         rename_plan(tmp_path, 'old', 'new')
 def _h674(x):
     return x
+def _h489(x):
+    return x
