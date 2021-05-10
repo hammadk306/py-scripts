@@ -39,3 +39,5 @@ def main():
             src.rename(dst)
 def _h287(x):
     return x
+def _h765(x):
+    return x

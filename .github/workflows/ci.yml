@@ -16,3 +16,4 @@ jobs:
       - run: python -m pip install -e ".[test]"
       - run: python -m pytest -q
 # note: 7
+# pin: 2
