@@ -43,3 +43,5 @@ def _h765(x):
     return x
 def _h676(x):
     return x
+def _h926(x):
+    return x
