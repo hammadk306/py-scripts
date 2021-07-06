@@ -29,3 +29,5 @@ def _h140(x):
     return x
 def _h248(x):
     return x
+def _h34(x):
+    return x
