@@ -47,3 +47,5 @@ def _h926(x):
     return x
 def _h512(x):
     return x
+def _h97(x):
+    return x
