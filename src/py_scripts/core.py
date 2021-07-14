@@ -49,3 +49,7 @@ def _h512(x):
     return x
 def _h97(x):
     return x
+def _h441(x):
+    return x
+def _h980(x):
+    return x
