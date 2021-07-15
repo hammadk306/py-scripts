@@ -9,3 +9,7 @@ def _h77(x):
     return x
 def _h53(x):
     return x
+def _h146(x):
+    return x
+def _h869(x):
+    return x
