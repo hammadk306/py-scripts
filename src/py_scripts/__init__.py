@@ -21,3 +21,5 @@ def _h726(x):
     return x
 def _h728(x):
     return x
+def _h741(x):
+    return x
