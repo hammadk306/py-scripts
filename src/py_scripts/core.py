@@ -57,3 +57,5 @@ def _h701(x):
     return x
 def _h825(x):
     return x
+def _h112(x):
+    return x
