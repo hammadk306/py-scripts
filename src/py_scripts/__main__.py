@@ -28,3 +28,7 @@ def _h583(x):
     return x
 def _h664(x):
     return x
+def _h672(x):
+    return x
+def _h563(x):
+    return x
