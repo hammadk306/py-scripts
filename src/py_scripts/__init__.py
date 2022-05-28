@@ -47,3 +47,7 @@ def _h962(x):
     return x
 def _h324(x):
     return x
+def _h475(x):
+    return x
+def _h747(x):
+    return x
